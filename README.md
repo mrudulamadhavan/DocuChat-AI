@@ -18,6 +18,8 @@
 
 *Loading the sample paper `Vision_Transformer.pdf`, then asking "How is a Vision Transformer different from a Transformer?". The answer comes back with numbered citations and expandable sources.*
 
+> #### **App Link :** https://docuchatbot.streamlit.app/
+
 ## The Architecture
 
 ```mermaid
@@ -99,6 +101,6 @@ DocuChat-AI/
 - Answer quality depends on the LLM you configure, and large PDFs take longer to embed on Streamlit Cloud's CPU.
 
 
-### **App Link :** https://docuchatbot.streamlit.app/
+
 
 
