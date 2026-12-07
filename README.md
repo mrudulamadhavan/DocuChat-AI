@@ -12,7 +12,7 @@
 
 ## Project Demo
 
-**🔴 Live app: [docuchatbot.streamlit.app](https://docuchatbot.streamlit.app)**
+
 
 ![DocuChat demo](docs/demo.gif)
 
@@ -97,5 +97,8 @@ DocuChat-AI/
 - The index lives in memory and resets when the session ends.
 - Scanned PDFs need OCR, which is not included.
 - Answer quality depends on the LLM you configure, and large PDFs take longer to embed on Streamlit Cloud's CPU.
+
+
+### **App Link :** https://docuchatbot.streamlit.app/
 
 
