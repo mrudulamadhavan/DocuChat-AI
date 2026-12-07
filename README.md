@@ -42,8 +42,6 @@ flowchart LR
 
 1) **Turned a heavy research pipeline into a lightweight app that deploys for free.**
 
-The original version needed 14 packages, including `unstructured[all-docs]`, ChromaDB, Selenium, Gradio, RAGAS and LangGraph, plus a local Ollama server, so it could not run on Streamlit Community Cloud. I rebuilt the core as a small library (`docuchat/`) with:
-
 - The **vector store** is plain NumPy cosine similarity instead of ChromaDB, and the LLM is a hosted API instead of a local model.
 - **Page-level citations:** loaders keep page numbers (PDF) and sheet names (Excel) through chunking, so every answer links back to its source.
 - **Swappable LLM backend:** one `llm.py` supports Google Gemini, any OpenAI-compatible API (Groq, OpenAI, OpenRouter) and local Ollama, switched by a secret, with no code change.
