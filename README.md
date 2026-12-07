@@ -40,8 +40,7 @@ flowchart LR
 
 ## The Technical Win
 
-1) **Turned a heavy research pipeline into a lightweight app that deploys for free.**
-
+- **Turned a heavy research pipeline into a lightweight app that deploys for free.**
 - The **vector store** is plain NumPy cosine similarity instead of ChromaDB, and the LLM is a hosted API instead of a local model.
 - **Page-level citations:** loaders keep page numbers (PDF) and sheet names (Excel) through chunking, so every answer links back to its source.
 - **Swappable LLM backend:** one `llm.py` supports Google Gemini, any OpenAI-compatible API (Groq, OpenAI, OpenRouter) and local Ollama, switched by a secret, with no code change.
