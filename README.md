@@ -3,7 +3,8 @@
 # 📚 DocuChat
 
 
-> Research papers, reports and spreadsheets hold the answers, but finding them means skimming dozens of pages, and generic chatbots give answers you can't verify. **DocuChat lets you chat with your own PDF, HTML, Excel, TXT and Markdown files and shows exactly which passage, on which page, each answer came from.**
+> Research papers, reports and spreadsheets hold the answers, but finding them means skimming dozens of pages, and generic chatbots give answers you can't verify.
+> **DocuChat lets you chat with your own PDF, HTML, Excel, TXT and Markdown files and shows exactly which passage, on which page, each answer came from.**
 
 </div>
 
